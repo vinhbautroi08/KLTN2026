@@ -1,0 +1,6 @@
+logs/
+.pytest_cache/
+wbsrc/
+waybackurls.exe
+.venv/
+*.egg-info/

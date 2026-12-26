@@ -1,0 +1,20 @@
+# Chỉ thêm domain bạn sở hữu hoặc được cấp phép bằng văn bản.
+allowlist:
+  - domain: example.com          
+  - domain: testphp.vulnweb.com
+  - domain: testasp.vulnweb.com
+  - domain: testaspnet.vulnweb.com
+  - domain: testhtml5.vulnweb.com
+    include_subdomains: false
+roles:
+  analyst: [discover_historical_urls, find_api_endpoints, filter_urls, get_url_statistics]
+  viewer: [get_url_statistics]
+limits:
+  max_results: 200
+  max_lines: 50000
+  timeout: 60
+  rate_limit: 5
+  rate_window: 60
+  cache_ttl: 600
+
+source: cdx
